@@ -1,0 +1,13 @@
+name = "Visti"
+author = "ag"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b3cb15ae57745723764b6d476b5c9085790fbd4cfa0210fff6422bad98e00a86"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

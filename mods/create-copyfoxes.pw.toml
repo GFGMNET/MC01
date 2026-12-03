@@ -1,0 +1,13 @@
+name = "Create: Copyfoxes"
+filename = "copyfoxies-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ab11e2c003fd567169f5fc809bc9003ac7413266"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9695356
+project-id = 1489148

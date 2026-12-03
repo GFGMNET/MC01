@@ -1,0 +1,13 @@
+name = "Create: Steel armor blocks Recipes"
+filename = "sab_tfmg_compat-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed4d60c164fa45951d158fe1beac5b3e95407486"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8967641
+project-id = 1571184

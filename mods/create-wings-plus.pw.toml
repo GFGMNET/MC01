@@ -1,0 +1,13 @@
+name = "Create: Wings Plus"
+filename = "createwingsplus-1.4.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da8d82da7651a49dda7faef7527e5bfdf0421ad7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8504877
+project-id = 1611861

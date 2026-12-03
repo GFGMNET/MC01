@@ -1,0 +1,13 @@
+name = "Better Create Aeronautics | With Create Addons & Improvements"
+filename = "Better-Create-Aeronautics-MC-1.21.1-7.3.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23e29b5f5f2c8e3ba5c9b694f7fe49237a1cdf86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9868147
+project-id = 1549771

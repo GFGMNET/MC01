@@ -1,0 +1,13 @@
+name = "CBC: Firepower Components"
+filename = "cbc_firepower_components-neoforge-1.21.1-0.4.5-beta.9.inventory.12-mc.1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a1c1acf3cc343655e8887472655ffbe8b68dc0a8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9709227
+project-id = 1548138
